@@ -5,7 +5,7 @@ As said in our team name, we reinvented the wheel - this thing is practically us
 - [[Downloading GFMS2]]
 - [[Configuring GFMS2]]
 ## Advanced Stuff
-- Installing Plugins
+- [[Installing Plugins]]
 - Writing your own plugins
 - And fully customising GFMS2!
 
