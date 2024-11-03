@@ -1,5 +1,4 @@
-# Configuration
-The configuration of GFMS2 can be done through the file [Config](https://github.com/gantnitsa/GFMS2/blob/main/B-GFMS2-v0-0-1/resources/Config), found in the resources folder.
+The configuration of GFMS2 is done through the file [Config](https://github.com/gantnitsa/GFMS2/blob/main/B-GFMS2-v0-0-1/resources/Config), found in the resources folder.
 
 Note that GFMS2 currently uses the index position of each string as the way to attribute each string to the command action, so _it is recommended_ that instead of creating your own Config file, edit the pre-existing one, so you do not accidentally change the order and jumble up the strings.
 # Plugin configuration
