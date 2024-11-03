@@ -2,7 +2,7 @@
 As said in our team name, we reinvented the wheel - this thing is practically useless given that there are many more useful programs out there but thank you nonetheless for choosing GFMS2.
 
 ## Basic
-- Download
+- [[Downloading GFMS2]]
 - Setup
 - [[Configuration]]
 ## Advanced
