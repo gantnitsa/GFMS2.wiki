@@ -1,7 +1,7 @@
 **Make this decision _very_ carefully - is GFMS2 the best for you?**<br/>
 Well the answer, sure as hell, is yes. So, go ahead and download it.<br/><br/>
 _The current version of GFMS is solely for Windows because of one pesky command. Apologies!_
-### Windows
+## Windows
 With Git the installation is very easy. Simply clone this repository, either through GitHub or by running the command:
 ```
 git clone https://github.com/gantnitsa/GFMS2
