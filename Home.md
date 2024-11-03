@@ -1,11 +1,11 @@
 # GFMS2 wiki!
 As said in our team name, we reinvented the wheel - this thing is practically useless given that there are many more useful programs out there but thank you nonetheless for choosing GFMS2.
 
-# The basics:
+#E Basic
 - Download
 - Setup
 - [[Configuration]]
-# Extra:
+## Advanced
 - Installing Plugins
 - Writing your own plugins
 - And fully customising GFMS2!
