@@ -3,7 +3,7 @@ As said in our team name, we reinvented the wheel - this thing is practically us
 
 ## The Basics
 - [[Downloading GFMS2]]
-- [[Configuration]]
+- [[Configuring GFMS2]]
 ## Advanced Stuff
 - Installing Plugins
 - Writing your own plugins
