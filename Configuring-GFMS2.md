@@ -6,6 +6,6 @@ Note that GFMS2 currently uses the index position of each string as the way to a
 1. terminate
 2. scroll
 3. switch
-> Any row hereafter may be used for comments.
+> The system will only register the first word (separated by spaces) of the row as the command, and thus comments may be made next to the word
 # Plugin configuration
 Plugin configuration will not be done through the master Config file, and will instead be done through the config files found in each plugin, with instructions to configure them up to the developer(s) of said plugin.
