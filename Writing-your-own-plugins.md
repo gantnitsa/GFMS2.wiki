@@ -42,7 +42,7 @@ class TMAS: #Within the file, define an eponymous class - this is where your com
 #The variables of CMD:
 #1. IN: the command from the system
 #2. DTSYS: the system datetime - the first element in such will be int(YYYYMMDD) and the second will be int(HHMM)
-        if CMD == '': #Leave the three system commands and *empty* command - the empty is used for initialisation.
+        if CMD == 'Init': #Leave the three system commands and 'Init' command - the 'Init' is used for initialisation.
             return([['Berrytown, hell yeah!'], '\'TMAS\' initialised']) #Return what response you want on the screen as the first element, and then the second as the console response.
         if CMD == 'goober me timbers':
             return(Berry(), 'Have a nice day!')
