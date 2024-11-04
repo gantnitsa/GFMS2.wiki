@@ -46,6 +46,8 @@ class TMAS: #Within the file, define an eponymous class - this is where your com
             return([['Berrytown, hell yeah!'], '\'TMAS\' initialised']) #Return what response you want on the screen as the first element, and then the second as the console response.
         if IN == 'goober me timbers':
             return([Berry(), 'Have a nice day!'])
+        else:
+            return([[], ''])
 def Berry(): #Internal functions are stored outside of the class
     with open('TMAS\Berry_info.txt', 'r') as FH: #Remember, the path of the 'main.py' is in GFMS2\resources.
         return(FH.read().split('\n'))
